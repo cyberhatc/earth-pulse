@@ -1,5 +1,7 @@
 # Earth Pulse
 
+https://earth-pulse-kkud.vercel.app/
+
 **An open-source, AI-powered explorer of how every place on Earth has changed over the last 40 years.**
 
 Built for the NASA Space Apps Challenge 2026, challenge: *Be An Earth System Trend Detective*.
